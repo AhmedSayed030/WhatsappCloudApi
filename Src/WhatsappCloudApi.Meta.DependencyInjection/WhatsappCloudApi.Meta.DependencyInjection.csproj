@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <LangVersion>default</LangVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\WhatsappCloudApi.DependencyInjection\WhatsappCloudApi.DependencyInjection.csproj" />
+      <ProjectReference Include="..\WhatsappCloudApi.Meta\WhatsappCloudApi.Meta.csproj" />
+    </ItemGroup>
+
+</Project>
